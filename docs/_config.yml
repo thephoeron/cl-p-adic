@@ -1,0 +1,5 @@
+remote_theme: pages-themes/minimal@v0.2.0
+plugins:
+  - jekyll-remote-theme
+title: CL-P-ADIC
+description: A planned portable library of p-adic numbers for Common Lisp, in which every number says how many of its digits are known.
